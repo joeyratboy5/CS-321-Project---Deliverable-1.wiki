@@ -1,4 +1,4 @@
-# Feature 1: [Peer to peer transfers](https://github.com/joeyratboy5/CS-321-Project---Deliverable-1/issues/1)\n
+# Feature 1: [**Peer to peer transfers**](https://github.com/joeyratboy5/CS-321-Project---Deliverable-1/issues/1)
 ##      Description: P2P transfer would allow any user with an account to send funds from one person to another.
 # Feature 2: [Vendor payments/transfers](https://github.com/joeyratboy5/CS-321-Project---Deliverable-1/issues/2)
 ##      Description: Vendor payments allow a Paylink user to send funds directly to any vendor that is registered with paylink. This would allow vendors to sell goods or services without requiring cash, or card processing, circumventing credit card fees.
