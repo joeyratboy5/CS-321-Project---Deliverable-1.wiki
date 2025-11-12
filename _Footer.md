@@ -35,7 +35,11 @@ Description: Funds are transferred between users, and both are notified of the t
 Class Diagram: 
 
 User --> [Create Account]
+
  │             │
+
  │         [View Account]
+
  │             │
+
  ------> [Transfer Money] --> [PromptScreen] --> [NotificationService]
