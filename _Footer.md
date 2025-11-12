@@ -36,10 +36,10 @@ Class Diagram:
 
 User --> [Create Account]
 
- │             │
+ │ ----------- │
 
- │         [View Account]
+ │ ------ [View Account]
 
- │             │
+ │ ----------- │
 
  ------> [Transfer Money] --> [PromptScreen] --> [NotificationService]
