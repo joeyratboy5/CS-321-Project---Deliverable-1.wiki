@@ -31,3 +31,11 @@ Use Case 5: Complete Transfer and Notify
 Actors: ActiveUser, DestinationUser, NotificationService
 
 Description: Funds are transferred between users, and both are notified of the transaction result.
+
+Class Diagram: 
+
+User --> [Create Account]
+ │             │
+ │         [View Account]
+ │             │
+ ------> [Transfer Money] --> [PromptScreen] --> [NotificationService]
