@@ -1,6 +1,7 @@
 Use Case 1: Create Account
 
 Actors: User, System
+
 Description:
 User enters their name, ID, and email on the IntroScreen. The system creates a new User instance and sets it as the active user.
 
